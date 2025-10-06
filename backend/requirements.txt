@@ -1,0 +1,7 @@
+Django>=4.2
+psycopg2-binary       # PostgreSQL-Datenbanktreiber
+gunicorn>=21.2        # WSGI-Server für Produktion
+djangorestframework   # Falls du eine API baust
+python-dotenv         # Für Umgebungsvariablen aus .env-Dateien
+django-cors-headers>=4.0.0
+django-extensions>=3.2
